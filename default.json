@@ -55,7 +55,8 @@
       "matchDepTypes": [
         "indirect"
       ],
-      "enabled": true
+      "enabled": true,
+      "dependencyDashboardApproval": true
     },
     {
       "matchManagers": [
